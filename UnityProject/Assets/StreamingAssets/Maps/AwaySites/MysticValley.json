@@ -1,6 +1,6 @@
 {
   "Ver": "1.0.0",
-  "MapName": "Mystic Valley",
+  "MapName": "The Mystic Valley",
   "ContainedMatrices": [
     {
       "Ver": "1.1.1",
@@ -628157,8 +628157,17 @@
                       "Data": "17"
                     },
                     {
+                      "Name": "defaultProjectile",
+                      "Data": "{\"ForeverId\":\"d191f0a3ffa55ff4e9bc3c01fe7abd08\",\"ComponentName\":\"Bullet\"}",
+                      "IsPrefabID": true
+                    },
+                    {
                       "Name": "gunLossChance",
                       "Data": "100"
+                    },
+                    {
+                      "Name": "defaultFireDelay",
+                      "Data": "3"
                     },
                     {
                       "Name": "turretType",
@@ -628253,8 +628262,17 @@
                       "Data": "27"
                     },
                     {
+                      "Name": "defaultProjectile",
+                      "Data": "{\"ForeverId\":\"d191f0a3ffa55ff4e9bc3c01fe7abd08\",\"ComponentName\":\"Bullet\"}",
+                      "IsPrefabID": true
+                    },
+                    {
                       "Name": "gunLossChance",
                       "Data": "100"
+                    },
+                    {
+                      "Name": "defaultFireDelay",
+                      "Data": "5"
                     },
                     {
                       "Name": "turretType",
@@ -635782,6 +635800,10 @@
                           "Data": "False"
                         },
                         {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
+                        },
+                        {
                           "Name": "doReverseAnimation",
                           "Data": "False"
                         },
@@ -640053,6 +640075,10 @@
                         {
                           "Name": "randomInitialSprite",
                           "Data": "False"
+                        },
+                        {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
                         },
                         {
                           "Name": "doReverseAnimation",
@@ -666876,10 +666902,6 @@
                       "Data": []
                     },
                     {
-                      "ClassID": "MeshRenderer@0",
-                      "Data": []
-                    },
-                    {
                       "ClassID": "LightSprite@0",
                       "Data": [
                         {
@@ -666903,6 +666925,10 @@
                           "Data": "0"
                         }
                       ]
+                    },
+                    {
+                      "ClassID": "MeshRenderer@0",
+                      "Data": []
                     },
                     {
                       "ClassID": "MeshFilter@0",
@@ -667239,63 +667265,6 @@
                         {
                           "Name": "InitialColour",
                           "Data": "«Òÿ\u0014"
-                        },
-                        {
-                          "Name": "initialSortingOrder",
-                          "Data": "-1"
-                        },
-                        {
-                          "Name": "initialSortingLayerName",
-                          "Data": ""
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "Name": "helper",
-                  "LocalPRS": "0┼0┼0┼36↔32↔1↔",
-                  "ObjectLayer": 28,
-                  "ID": "0,4",
-                  "ClassDatas": [
-                    {
-                      "ClassID": "Transform@0",
-                      "Data": []
-                    },
-                    {
-                      "ClassID": "SpriteRenderer@0",
-                      "Data": []
-                    },
-                    {
-                      "ClassID": "SpriteHandler@0",
-                      "Data": [
-                        {
-                          "Name": "NetworkThis",
-                          "Data": "True"
-                        },
-                        {
-                          "Name": "InitialPresentSpriteSet",
-                          "Data": "5bdbe339de217f646897cd4330d637b6"
-                        },
-                        {
-                          "Name": "randomInitialSprite",
-                          "Data": "False"
-                        },
-                        {
-                          "Name": "doReverseAnimation",
-                          "Data": "False"
-                        },
-                        {
-                          "Name": "pushTextureOnStartUp",
-                          "Data": "True"
-                        },
-                        {
-                          "Name": "initialVariantIndex",
-                          "Data": "0"
-                        },
-                        {
-                          "Name": "InitialColour",
-                          "Data": "ÿÿÿÿ"
                         },
                         {
                           "Name": "initialSortingOrder",
@@ -673379,6 +673348,10 @@
                           "Data": "False"
                         },
                         {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
+                        },
+                        {
                           "Name": "doReverseAnimation",
                           "Data": "False"
                         },
@@ -673504,6 +673477,10 @@
                         {
                           "Name": "randomInitialSprite",
                           "Data": "False"
+                        },
+                        {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
                         },
                         {
                           "Name": "doReverseAnimation",
@@ -673633,6 +673610,10 @@
                           "Data": "False"
                         },
                         {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
+                        },
+                        {
                           "Name": "doReverseAnimation",
                           "Data": "False"
                         },
@@ -673758,6 +673739,10 @@
                         {
                           "Name": "randomInitialSprite",
                           "Data": "False"
+                        },
+                        {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
                         },
                         {
                           "Name": "doReverseAnimation",
@@ -673887,6 +673872,10 @@
                           "Data": "False"
                         },
                         {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
+                        },
+                        {
                           "Name": "doReverseAnimation",
                           "Data": "False"
                         },
@@ -674014,6 +674003,10 @@
                           "Data": "False"
                         },
                         {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
+                        },
+                        {
                           "Name": "doReverseAnimation",
                           "Data": "False"
                         },
@@ -674139,6 +674132,10 @@
                         {
                           "Name": "randomInitialSprite",
                           "Data": "False"
+                        },
+                        {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
                         },
                         {
                           "Name": "doReverseAnimation",
@@ -674965,6 +674962,10 @@
                           "Data": "False"
                         },
                         {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
+                        },
+                        {
                           "Name": "doReverseAnimation",
                           "Data": "False"
                         },
@@ -675092,6 +675093,10 @@
                           "Data": "False"
                         },
                         {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
+                        },
+                        {
                           "Name": "doReverseAnimation",
                           "Data": "False"
                         },
@@ -675217,6 +675222,10 @@
                         {
                           "Name": "randomInitialSprite",
                           "Data": "False"
+                        },
+                        {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
                         },
                         {
                           "Name": "doReverseAnimation",
@@ -675381,6 +675390,10 @@
                           "Data": "False"
                         },
                         {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
+                        },
+                        {
                           "Name": "doReverseAnimation",
                           "Data": "False"
                         },
@@ -675508,6 +675521,10 @@
                           "Data": "False"
                         },
                         {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
+                        },
+                        {
                           "Name": "doReverseAnimation",
                           "Data": "False"
                         },
@@ -675633,6 +675650,10 @@
                         {
                           "Name": "randomInitialSprite",
                           "Data": "False"
+                        },
+                        {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
                         },
                         {
                           "Name": "doReverseAnimation",
@@ -676752,6 +676773,10 @@
                           "Data": "False"
                         },
                         {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
+                        },
+                        {
                           "Name": "doReverseAnimation",
                           "Data": "False"
                         },
@@ -676877,6 +676902,10 @@
                         {
                           "Name": "randomInitialSprite",
                           "Data": "False"
+                        },
+                        {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
                         },
                         {
                           "Name": "doReverseAnimation",
@@ -677034,6 +677063,10 @@
                           "Data": "False"
                         },
                         {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
+                        },
+                        {
                           "Name": "doReverseAnimation",
                           "Data": "False"
                         },
@@ -677159,6 +677192,10 @@
                         {
                           "Name": "randomInitialSprite",
                           "Data": "False"
+                        },
+                        {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
                         },
                         {
                           "Name": "doReverseAnimation",
@@ -678339,6 +678376,10 @@
                           "Data": "False"
                         },
                         {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
+                        },
+                        {
                           "Name": "doReverseAnimation",
                           "Data": "False"
                         },
@@ -678478,6 +678519,10 @@
                         {
                           "Name": "randomInitialSprite",
                           "Data": "False"
+                        },
+                        {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
                         },
                         {
                           "Name": "doReverseAnimation",
@@ -679031,6 +679076,10 @@
                           "Data": "False"
                         },
                         {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
+                        },
+                        {
                           "Name": "doReverseAnimation",
                           "Data": "False"
                         },
@@ -679156,6 +679205,10 @@
                         {
                           "Name": "randomInitialSprite",
                           "Data": "False"
+                        },
+                        {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
                         },
                         {
                           "Name": "doReverseAnimation",
@@ -679299,6 +679352,10 @@
                           "Data": "False"
                         },
                         {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
+                        },
+                        {
                           "Name": "doReverseAnimation",
                           "Data": "False"
                         },
@@ -679424,6 +679481,10 @@
                         {
                           "Name": "randomInitialSprite",
                           "Data": "False"
+                        },
+                        {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
                         },
                         {
                           "Name": "doReverseAnimation",
@@ -680080,6 +680141,10 @@
                           "Data": "False"
                         },
                         {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
+                        },
+                        {
                           "Name": "doReverseAnimation",
                           "Data": "False"
                         },
@@ -680279,6 +680344,10 @@
                         {
                           "Name": "randomInitialSprite",
                           "Data": "False"
+                        },
+                        {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
                         },
                         {
                           "Name": "doReverseAnimation",
@@ -681228,6 +681297,10 @@
                           "Data": "False"
                         },
                         {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
+                        },
+                        {
                           "Name": "doReverseAnimation",
                           "Data": "False"
                         },
@@ -681476,6 +681549,10 @@
                           "Data": "False"
                         },
                         {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
+                        },
+                        {
                           "Name": "doReverseAnimation",
                           "Data": "False"
                         },
@@ -681634,6 +681711,10 @@
                         {
                           "Name": "randomInitialSprite",
                           "Data": "False"
+                        },
+                        {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
                         },
                         {
                           "Name": "doReverseAnimation",
@@ -681796,6 +681877,10 @@
                           "Data": "False"
                         },
                         {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
+                        },
+                        {
                           "Name": "doReverseAnimation",
                           "Data": "False"
                         },
@@ -681956,6 +682041,10 @@
                           "Data": "False"
                         },
                         {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
+                        },
+                        {
                           "Name": "doReverseAnimation",
                           "Data": "False"
                         },
@@ -682114,6 +682203,10 @@
                         {
                           "Name": "randomInitialSprite",
                           "Data": "False"
+                        },
+                        {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
                         },
                         {
                           "Name": "doReverseAnimation",
@@ -683218,6 +683311,10 @@
                           "Data": "False"
                         },
                         {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
+                        },
+                        {
                           "Name": "doReverseAnimation",
                           "Data": "False"
                         },
@@ -683944,6 +684041,10 @@
                         {
                           "Name": "randomInitialSprite",
                           "Data": "False"
+                        },
+                        {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
                         },
                         {
                           "Name": "doReverseAnimation",
@@ -685164,6 +685265,10 @@
                           "Data": "False"
                         },
                         {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
+                        },
+                        {
                           "Name": "doReverseAnimation",
                           "Data": "False"
                         },
@@ -685338,6 +685443,10 @@
                           "Data": "False"
                         },
                         {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
+                        },
+                        {
                           "Name": "doReverseAnimation",
                           "Data": "False"
                         },
@@ -685496,6 +685605,10 @@
                         {
                           "Name": "randomInitialSprite",
                           "Data": "False"
+                        },
+                        {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
                         },
                         {
                           "Name": "doReverseAnimation",
@@ -685658,6 +685771,10 @@
                           "Data": "False"
                         },
                         {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
+                        },
+                        {
                           "Name": "doReverseAnimation",
                           "Data": "False"
                         },
@@ -685818,6 +685935,10 @@
                           "Data": "False"
                         },
                         {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
+                        },
+                        {
                           "Name": "doReverseAnimation",
                           "Data": "False"
                         },
@@ -685976,6 +686097,10 @@
                         {
                           "Name": "randomInitialSprite",
                           "Data": "False"
+                        },
+                        {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
                         },
                         {
                           "Name": "doReverseAnimation",
@@ -686306,10 +686431,10 @@
             }
           },
           {
-            "GitID": "1gVVwsp$tC6EF8VO_69n_-87.9971┼21┼0┼",
+            "GitID": "1gVVwsp$tC6EF8VO_69n_-87.997┼21┼0┼",
             "PrefabID": "1gVVwsp$tC6EF8VO_69n",
             "Name": "MobSpawner lizard",
-            "LocalPRS": "-87.9971┼21┼0┼",
+            "LocalPRS": "-87.997┼21┼0┼",
             "SortPath": "MapObjects/MobSpawners/tele - TEMP - return to matching placeholders eventually",
             "Object": {
               "ClassDatas": [
@@ -686327,10 +686452,10 @@
             }
           },
           {
-            "GitID": "1gVVwsp$tC6EF8VO_69n_-87.9961┼21┼0┼",
+            "GitID": "1gVVwsp$tC6EF8VO_69n_-87.996┼21┼0┼",
             "PrefabID": "1gVVwsp$tC6EF8VO_69n",
             "Name": "MobSpawner god endgamevisit",
-            "LocalPRS": "-87.9961┼21┼0┼",
+            "LocalPRS": "-87.996┼21┼0┼",
             "SortPath": "MapObjects/MobSpawners/tele - TEMP - return to matching placeholders eventually",
             "Object": {
               "ClassDatas": [
@@ -686348,10 +686473,10 @@
             }
           },
           {
-            "GitID": "1gVVwsp$tC6EF8VO_69n_-87.9951┼21┼0┼",
+            "GitID": "1gVVwsp$tC6EF8VO_69n_-87.995┼21┼0┼",
             "PrefabID": "1gVVwsp$tC6EF8VO_69n",
             "Name": "MobSpawner gondola (2)",
-            "LocalPRS": "-87.9951┼21┼0┼",
+            "LocalPRS": "-87.995┼21┼0┼",
             "SortPath": "MapObjects/MobSpawners/tele - TEMP - return to matching placeholders eventually",
             "Object": {
               "ClassDatas": [
@@ -686369,10 +686494,31 @@
             }
           },
           {
-            "GitID": "1gVVwsp$tC6EF8VO_69n_-87.9932┼21┼0┼",
+            "GitID": "1gVVwsp$tC6EF8VO_69n_-87.994┼21┼0┼",
+            "PrefabID": "1gVVwsp$tC6EF8VO_69n",
+            "Name": "MobSpawner CatCak",
+            "LocalPRS": "-87.994┼21┼0┼",
+            "SortPath": "MapObjects/MobSpawners/tele - TEMP - return to matching placeholders eventually",
+            "Object": {
+              "ClassDatas": [
+                {
+                  "ClassID": "LegacyMobSpawnScript@0",
+                  "Data": [
+                    {
+                      "Name": "MobToSpawn",
+                      "Data": "3f2f2704988bd9346901595057b7513d",
+                      "IsPrefabID": true
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "GitID": "1gVVwsp$tC6EF8VO_69n_-87.993┼21┼0┼",
             "PrefabID": "1gVVwsp$tC6EF8VO_69n",
             "Name": "MobSpawner fox",
-            "LocalPRS": "-87.9932┼21┼0┼",
+            "LocalPRS": "-87.993┼21┼0┼",
             "SortPath": "MapObjects/MobSpawners/tele - TEMP - return to matching placeholders eventually",
             "Object": {
               "ClassDatas": [
@@ -686390,10 +686536,10 @@
             }
           },
           {
-            "GitID": "1gVVwsp$tC6EF8VO_69n_-87.9922┼21┼0┼",
+            "GitID": "1gVVwsp$tC6EF8VO_69n_-87.992┼21┼0┼",
             "PrefabID": "1gVVwsp$tC6EF8VO_69n",
             "Name": "MobSpawner sneknice",
-            "LocalPRS": "-87.9922┼21┼0┼",
+            "LocalPRS": "-87.992┼21┼0┼",
             "SortPath": "MapObjects/MobSpawners/tele - TEMP - return to matching placeholders eventually",
             "Object": {
               "ClassDatas": [
@@ -686403,27 +686549,6 @@
                     {
                       "Name": "MobToSpawn",
                       "Data": "a842771eff0d78e42bb2686d82094c96",
-                      "IsPrefabID": true
-                    }
-                  ]
-                }
-              ]
-            }
-          },
-          {
-            "GitID": "1gVVwsp$tC6EF8VO_69n_-87.99┼21┼0┼",
-            "PrefabID": "1gVVwsp$tC6EF8VO_69n",
-            "Name": "MobSpawner CatCak",
-            "LocalPRS": "-87.99┼21┼0┼",
-            "SortPath": "MapObjects/MobSpawners/tele - TEMP - return to matching placeholders eventually",
-            "Object": {
-              "ClassDatas": [
-                {
-                  "ClassID": "LegacyMobSpawnScript@0",
-                  "Data": [
-                    {
-                      "Name": "MobToSpawn",
-                      "Data": "3f2f2704988bd9346901595057b7513d",
                       "IsPrefabID": true
                     }
                   ]
@@ -686533,6 +686658,10 @@
                         {
                           "Name": "randomInitialSprite",
                           "Data": "False"
+                        },
+                        {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
                         },
                         {
                           "Name": "doReverseAnimation",
@@ -686734,6 +686863,10 @@
                         {
                           "Name": "randomInitialSprite",
                           "Data": "False"
+                        },
+                        {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
                         },
                         {
                           "Name": "doReverseAnimation",
@@ -687624,6 +687757,10 @@
                           "Data": "False"
                         },
                         {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
+                        },
+                        {
                           "Name": "doReverseAnimation",
                           "Data": "False"
                         },
@@ -687749,6 +687886,10 @@
                         {
                           "Name": "randomInitialSprite",
                           "Data": "False"
+                        },
+                        {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
                         },
                         {
                           "Name": "doReverseAnimation",
@@ -687892,6 +688033,10 @@
                           "Data": "False"
                         },
                         {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
+                        },
+                        {
                           "Name": "doReverseAnimation",
                           "Data": "False"
                         },
@@ -688017,6 +688162,10 @@
                         {
                           "Name": "randomInitialSprite",
                           "Data": "False"
+                        },
+                        {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
                         },
                         {
                           "Name": "doReverseAnimation",
@@ -688619,6 +688768,10 @@
                           "Data": "False"
                         },
                         {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
+                        },
+                        {
                           "Name": "doReverseAnimation",
                           "Data": "False"
                         },
@@ -688758,6 +688911,10 @@
                         {
                           "Name": "randomInitialSprite",
                           "Data": "False"
+                        },
+                        {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
                         },
                         {
                           "Name": "doReverseAnimation",
@@ -689683,6 +689840,10 @@
                           "Data": "False"
                         },
                         {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
+                        },
+                        {
                           "Name": "doReverseAnimation",
                           "Data": "False"
                         },
@@ -689808,6 +689969,10 @@
                         {
                           "Name": "randomInitialSprite",
                           "Data": "False"
+                        },
+                        {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
                         },
                         {
                           "Name": "doReverseAnimation",
@@ -689965,6 +690130,10 @@
                           "Data": "False"
                         },
                         {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
+                        },
+                        {
                           "Name": "doReverseAnimation",
                           "Data": "False"
                         },
@@ -690090,6 +690259,10 @@
                         {
                           "Name": "randomInitialSprite",
                           "Data": "False"
+                        },
+                        {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
                         },
                         {
                           "Name": "doReverseAnimation",
@@ -690971,6 +691144,10 @@
                           "Data": "False"
                         },
                         {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
+                        },
+                        {
                           "Name": "doReverseAnimation",
                           "Data": "False"
                         },
@@ -691098,6 +691275,10 @@
                           "Data": "False"
                         },
                         {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
+                        },
+                        {
                           "Name": "doReverseAnimation",
                           "Data": "False"
                         },
@@ -691223,6 +691404,10 @@
                         {
                           "Name": "randomInitialSprite",
                           "Data": "False"
+                        },
+                        {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
                         },
                         {
                           "Name": "doReverseAnimation",
@@ -691387,6 +691572,10 @@
                           "Data": "False"
                         },
                         {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
+                        },
+                        {
                           "Name": "doReverseAnimation",
                           "Data": "False"
                         },
@@ -691514,6 +691703,10 @@
                           "Data": "False"
                         },
                         {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
+                        },
+                        {
                           "Name": "doReverseAnimation",
                           "Data": "False"
                         },
@@ -691639,6 +691832,10 @@
                         {
                           "Name": "randomInitialSprite",
                           "Data": "False"
+                        },
+                        {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
                         },
                         {
                           "Name": "doReverseAnimation",
@@ -692272,6 +692469,10 @@
                           "Data": "False"
                         },
                         {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
+                        },
+                        {
                           "Name": "doReverseAnimation",
                           "Data": "False"
                         },
@@ -692397,6 +692598,10 @@
                         {
                           "Name": "randomInitialSprite",
                           "Data": "False"
+                        },
+                        {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
                         },
                         {
                           "Name": "doReverseAnimation",
@@ -692526,6 +692731,10 @@
                           "Data": "False"
                         },
                         {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
+                        },
+                        {
                           "Name": "doReverseAnimation",
                           "Data": "False"
                         },
@@ -692651,6 +692860,10 @@
                         {
                           "Name": "randomInitialSprite",
                           "Data": "False"
+                        },
+                        {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
                         },
                         {
                           "Name": "doReverseAnimation",
@@ -692780,6 +692993,10 @@
                           "Data": "False"
                         },
                         {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
+                        },
+                        {
                           "Name": "doReverseAnimation",
                           "Data": "False"
                         },
@@ -692907,6 +693124,10 @@
                           "Data": "False"
                         },
                         {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
+                        },
+                        {
                           "Name": "doReverseAnimation",
                           "Data": "False"
                         },
@@ -693032,6 +693253,10 @@
                         {
                           "Name": "randomInitialSprite",
                           "Data": "False"
+                        },
+                        {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
                         },
                         {
                           "Name": "doReverseAnimation",
@@ -694553,7 +694778,7 @@
                     },
                     {
                       "Name": "MobSpawners#194",
-                      "Data": "1gVVwsp$tC6EF8VO_69n_-87.9922┼21┼0┼@0@LegacyMobSpawnScript@0"
+                      "Data": "1gVVwsp$tC6EF8VO_69n_-87.992┼21┼0┼@0@LegacyMobSpawnScript@0"
                     },
                     {
                       "Name": "MobSpawners#193",
@@ -694581,7 +694806,7 @@
                     },
                     {
                       "Name": "MobSpawners#187",
-                      "Data": "1gVVwsp$tC6EF8VO_69n_-34.9961┼-86┼0┼@0@LegacyMobSpawnScript@0"
+                      "Data": "1gVVwsp$tC6EF8VO_69n_-34.996┼-86┼0┼@0@LegacyMobSpawnScript@0"
                     },
                     {
                       "Name": "MobSpawners#186",
@@ -694613,7 +694838,7 @@
                     },
                     {
                       "Name": "MobSpawners#179",
-                      "Data": "1gVVwsp$tC6EF8VO_69n_-87.9971┼21┼0┼@0@LegacyMobSpawnScript@0"
+                      "Data": "1gVVwsp$tC6EF8VO_69n_-87.997┼21┼0┼@0@LegacyMobSpawnScript@0"
                     },
                     {
                       "Name": "MobSpawners#178",
@@ -694809,11 +695034,11 @@
                     },
                     {
                       "Name": "MobSpawners#130",
-                      "Data": "1gVVwsp$tC6EF8VO_69n_-87.9951┼21┼0┼@0@LegacyMobSpawnScript@0"
+                      "Data": "1gVVwsp$tC6EF8VO_69n_-87.995┼21┼0┼@0@LegacyMobSpawnScript@0"
                     },
                     {
                       "Name": "MobSpawners#129",
-                      "Data": "1gVVwsp$tC6EF8VO_69n_-87.9961┼21┼0┼@0@LegacyMobSpawnScript@0"
+                      "Data": "1gVVwsp$tC6EF8VO_69n_-87.996┼21┼0┼@0@LegacyMobSpawnScript@0"
                     },
                     {
                       "Name": "MobSpawners#128",
@@ -694841,7 +695066,7 @@
                     },
                     {
                       "Name": "MobSpawners#122",
-                      "Data": "1gVVwsp$tC6EF8VO_69n_-87.9932┼21┼0┼@0@LegacyMobSpawnScript@0"
+                      "Data": "1gVVwsp$tC6EF8VO_69n_-87.993┼21┼0┼@0@LegacyMobSpawnScript@0"
                     },
                     {
                       "Name": "MobSpawners#121",
@@ -695133,7 +695358,7 @@
                     },
                     {
                       "Name": "MobSpawners#49",
-                      "Data": "1gVVwsp$tC6EF8VO_69n_-34.9971┼-86┼0┼@0@LegacyMobSpawnScript@0"
+                      "Data": "1gVVwsp$tC6EF8VO_69n_-34.997┼-86┼0┼@0@LegacyMobSpawnScript@0"
                     },
                     {
                       "Name": "MobSpawners#48",
@@ -695173,7 +695398,7 @@
                     },
                     {
                       "Name": "MobSpawners#39",
-                      "Data": "1gVVwsp$tC6EF8VO_69n_-26.9971┼-86┼0┼@0@LegacyMobSpawnScript@0"
+                      "Data": "1gVVwsp$tC6EF8VO_69n_-26.997┼-86┼0┼@0@LegacyMobSpawnScript@0"
                     },
                     {
                       "Name": "MobSpawners#38",
@@ -695217,7 +695442,7 @@
                     },
                     {
                       "Name": "MobSpawners#28",
-                      "Data": "1gVVwsp$tC6EF8VO_69n_-87.99┼21┼0┼@0@LegacyMobSpawnScript@0"
+                      "Data": "1gVVwsp$tC6EF8VO_69n_-87.994┼21┼0┼@0@LegacyMobSpawnScript@0"
                     },
                     {
                       "Name": "MobSpawners#27",
@@ -700220,6 +700445,19 @@
                       "Data": "Why did our junior cargo technician just become the King of Mystic Valley? Oh well--The planetoid is worth a decent amount. Good work."
                     }
                   ]
+                },
+                {
+                  "ClassID": "BodyPartBehaviors@0",
+                  "Data": [
+                    {
+                      "Name": "syncDirection",
+                      "Data": "ServerToClient"
+                    },
+                    {
+                      "Name": "syncMode",
+                      "Data": "Observers"
+                    }
+                  ]
                 }
               ],
               "Children": [
@@ -700231,10 +700469,6 @@
                   "ClassDatas": [
                     {
                       "ClassID": "Transform@0",
-                      "Data": []
-                    },
-                    {
-                      "ClassID": "MeshRenderer@0",
                       "Data": []
                     },
                     {
@@ -700263,6 +700497,10 @@
                       ]
                     },
                     {
+                      "ClassID": "MeshRenderer@0",
+                      "Data": []
+                    },
+                    {
                       "ClassID": "MeshFilter@0",
                       "Data": []
                     },
@@ -700272,6 +700510,10 @@
                         {
                           "Name": "NetworkThis",
                           "Data": "True"
+                        },
+                        {
+                          "Name": "InitialPresentSpriteSet",
+                          "Data": "994f4a6b1674bf2449b3a17431347e5a"
                         },
                         {
                           "Name": "randomInitialSprite",
@@ -700295,7 +700537,7 @@
                         },
                         {
                           "Name": "InitialColour",
-                          "Data": "ÿÿÿÿ"
+                          "Data": "Ûéó¼"
                         },
                         {
                           "Name": "initialSortingOrder",
@@ -704877,63 +705119,6 @@
                         {
                           "Name": "InitialColour",
                           "Data": "«Òÿ\u0014"
-                        },
-                        {
-                          "Name": "initialSortingOrder",
-                          "Data": "-1"
-                        },
-                        {
-                          "Name": "initialSortingLayerName",
-                          "Data": ""
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "Name": "helper",
-                  "LocalPRS": "0┼0┼0┼36↔32↔1↔",
-                  "ObjectLayer": 28,
-                  "ID": "0,4",
-                  "ClassDatas": [
-                    {
-                      "ClassID": "Transform@0",
-                      "Data": []
-                    },
-                    {
-                      "ClassID": "SpriteRenderer@0",
-                      "Data": []
-                    },
-                    {
-                      "ClassID": "SpriteHandler@0",
-                      "Data": [
-                        {
-                          "Name": "NetworkThis",
-                          "Data": "True"
-                        },
-                        {
-                          "Name": "InitialPresentSpriteSet",
-                          "Data": "5bdbe339de217f646897cd4330d637b6"
-                        },
-                        {
-                          "Name": "randomInitialSprite",
-                          "Data": "False"
-                        },
-                        {
-                          "Name": "doReverseAnimation",
-                          "Data": "False"
-                        },
-                        {
-                          "Name": "pushTextureOnStartUp",
-                          "Data": "True"
-                        },
-                        {
-                          "Name": "initialVariantIndex",
-                          "Data": "0"
-                        },
-                        {
-                          "Name": "InitialColour",
-                          "Data": "ÿÿÿÿ"
                         },
                         {
                           "Name": "initialSortingOrder",
@@ -717867,26 +718052,6 @@
             }
           },
           {
-            "GitID": "d3c71176f32c1274b929f3a88695a795_-59┼-73┼0┼",
-            "PrefabID": "d3c71176f32c1274b929f3a88695a795",
-            "Name": "Paper ECC (1)",
-            "LocalPRS": "-59┼-73┼0┼",
-            "SortPath": "MapObjects/Notes",
-            "Object": {
-              "ClassDatas": [
-                {
-                  "ClassID": "Paper@0",
-                  "Data": [
-                    {
-                      "Name": "initialText",
-                      "Data": "<size=20>The History of Mystic Valley, pt. 1\n\nOnce in a rare while, the advanced and enigmatic alien race known to some as Abductors get their hands on DNA from a Space Wizard. After accumulating a sufficient quantity of such genomes over many decades, they embarked on a research project: The aliens constructed a tiny planetoid and seeded it with organisms engineered with genes associated with magical ability in order to study the biological effects and spectral emissions of concentrated magical power when these genes are deliberately amplified over generations. The aliens sought to generate the strongest magical phenomena they could in order to collect clear readings for analysis, but their unfamiliarity with the workings of magic resulted in a state of uncontrolled interactions and feedback loops that spilled over into spacetime distortions and which those attuned to magic find both profane and highly disruptive (plus, a magician never reveals his secrets). Therefore, the Wizard Federation tasked one of their most capable agents to the site to neutralize this offense and protect the Secrets of Magic. The Good Wizard (thusly titled because he is good at wizardry) developed a solution to the situation in The Prophecy, a spell precisely tuned to align all the beings' magical energies toward a King--an outsider possessing no magical capability--in whom the energies would be contained and neutralized.\n\n(The lifeforms here have great latent magical power but, having been unnaturally placed here only a few generations ago, haven't had enough time to develop it into any usable/directable form--supernatural phenomena and arcane manifestations are simply taken for granted by the denizens.)</size>"
-                    }
-                  ]
-                }
-              ]
-            }
-          },
-          {
             "GitID": "f2441585d37f1914395df59a57c5e925_-59┼-69┼0┼",
             "PrefabID": "f2441585d37f1914395df59a57c5e925",
             "Name": "Shutters (3)",
@@ -718489,30 +718654,6 @@
                     {
                       "Name": "mappingNotNeedToLink",
                       "Data": "True"
-                    }
-                  ]
-                }
-              ]
-            }
-          },
-          {
-            "GitID": "d3c71176f32c1274b929f3a88695a795_-58┼-73┼0┼",
-            "PrefabID": "d3c71176f32c1274b929f3a88695a795",
-            "Name": "Paper ECC (2)",
-            "LocalPRS": "-58┼-73┼0┼",
-            "SortPath": "MapObjects/Notes",
-            "Object": {
-              "ClassDatas": [
-                {
-                  "ClassID": "Paper@0",
-                  "Data": [
-                    {
-                      "Name": "initialText",
-                      "Data": "<size=17>The History of Mystic Valley, pt. 2\n\nTwilight Group, a boutique, advanced R&D and consulting company, was the first outside party to detect the site's anomalous emissions and, by way of their own experimental and theoretical knowledge, hypothesized that they could harness them to derive usable energy and highly exotic materials from the phenomena the aliens were producing to study. They established a substantial operation to study and process these energies, constructing a vertical structure that pierced directly into the nexus of magical disruption, as well as further stoking the opposed forces feeding it.\n\nSeveral years later, Nanotrasen's long-range scans detected anomalous readings from the planetoid as well and dispatched a M.O.R.O.N. to the site on a classified mission to asses the anomaly and inform further action (under the cover of an ordinary reconnassance and sampling mission). Upon its arrival, the Good Wizard interfered with the craft to prevent Nanotrasen from learning the significance of the site and arriving in numbers to cause the Federation further trouble. Nanotrasen standard procedure called for retrieving the craft and its crewman but the matter was not made a high priority, as the planetoid contained plenty of edible plant life and was projected to drift into range of one of NT's gateway-equipped remote mining stations within at most 30 months. The Wizard took advantage of this eventuality and prepared a ritual which the members of Nanotrasen's excursion would be led to manifest by scaling the tower, passing through the magical nexus, and being crowned King.\n\nAnd thus the experiment reached its end, the wild magics ceased, and the Mystic Valley began a long era of peace and harmony.</size>"
-                    },
-                    {
-                      "Name": "<CustomLineLimit>k__BackingField",
-                      "Data": "28"
                     }
                   ]
                 }
@@ -722508,26 +722649,6 @@
             }
           },
           {
-            "GitID": "d3c71176f32c1274b929f3a88695a795_-55┼-73┼0┼",
-            "PrefabID": "d3c71176f32c1274b929f3a88695a795",
-            "Name": "Paper ECC (3)",
-            "LocalPRS": "-55┼-73┼0┼",
-            "SortPath": "MapObjects/Notes",
-            "Object": {
-              "ClassDatas": [
-                {
-                  "ClassID": "Paper@0",
-                  "Data": [
-                    {
-                      "Name": "initialText",
-                      "Data": "The History of Mystic Valley, Addendum\n\nErnesto Funtime, a Nanotrasen employee marooned and thought dead after an accident, sold himself into indentured servitude in exchange for passage on a ship by which he could return home. While paying off his debt, he was contracted by Twilight Group to map the site early in their exploration. One day, he tripped and fell into the nexus of anomalous energies and was never seen again, yet in the process, the magics of the site produced a strange manifestation of his lifelong wish: To be promoted to a role at NT Central Command."
-                    }
-                  ]
-                }
-              ]
-            }
-          },
-          {
             "GitID": "991d9e2b162f7ef4ca9b4fd2bdba60d2_-55┼-58┼0┼",
             "PrefabID": "991d9e2b162f7ef4ca9b4fd2bdba60d2",
             "Name": "TurretControlPanel hell",
@@ -724706,72 +724827,6 @@
             "SortPath": "MapObjects/Other"
           },
           {
-            "GitID": "e1a3383a08b233944b82cd78e6625a17_-53┼-78┼0┼",
-            "PrefabID": "e1a3383a08b233944b82cd78e6625a17",
-            "Name": "sign",
-            "LocalPRS": "-53┼-78┼0┼",
-            "SortPath": "MapObjects/Signs/metal signs - dark",
-            "Object": {
-              "ClassDatas": [
-                {
-                  "ClassID": "Integrity@0",
-                  "Data": [
-                    {
-                      "Name": "Resistances@Flammable",
-                      "Data": "False"
-                    }
-                  ]
-                },
-                {
-                  "ClassID": "ObjectAttributes@0",
-                  "Data": [
-                    {
-                      "Name": "initialDescription",
-                      "Data": "\n\\\n\\          This vault contains all the weed that was\n\\          consumed in the making of Valley.\n\\"
-                    }
-                  ]
-                }
-              ],
-              "Children": [
-                {
-                  "ID": "0,0",
-                  "ClassDatas": [
-                    {
-                      "ClassID": "SpriteHandler@0",
-                      "Data": [
-                        {
-                          "Name": "InitialPresentSpriteSet",
-                          "Data": "ac749dbec1f19ca428d00c15674c03b1"
-                        },
-                        {
-                          "Name": "InitialColour",
-                          "Data": "´´´ÿ"
-                        }
-                      ]
-                    },
-                    {
-                      "ClassID": "LightEmissionBehaviour@0",
-                      "Data": [
-                        {
-                          "Name": "mIntensity",
-                          "Data": "0.02"
-                        },
-                        {
-                          "Name": "mAdditionalEmission",
-                          "Data": "0"
-                        },
-                        {
-                          "Name": "mScale",
-                          "Data": "1"
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          },
-          {
             "GitID": "7976a84ef9209f14697cdd941b913e2a_-53┼-73┼0┼",
             "PrefabID": "7976a84ef9209f14697cdd941b913e2a",
             "NameMatches": true,
@@ -724805,6 +724860,30 @@
                     {
                       "Name": "<IgnoreMaxDistanceMapper>k__BackingField",
                       "Data": "True"
+                    },
+                    {
+                      "Name": "<RequireLink>k__BackingField",
+                      "Data": "False"
+                    }
+                  ]
+                }
+              ],
+              "Children": [
+                {
+                  "ID": "0,0",
+                  "ClassDatas": [
+                    {
+                      "ClassID": "SpriteHandler@0",
+                      "Data": [
+                        {
+                          "Name": "InitialPresentSpriteSet",
+                          "Data": "e13c71d185e78764cba01b9bdc37027e"
+                        },
+                        {
+                          "Name": "initialVariantIndex",
+                          "Data": "1"
+                        }
+                      ]
                     }
                   ]
                 }
@@ -724837,26 +724916,6 @@
                     {
                       "Name": "<RequireLink>k__BackingField",
                       "Data": "False"
-                    }
-                  ]
-                }
-              ]
-            }
-          },
-          {
-            "GitID": "f2441585d37f1914395df59a57c5e925_-53┼-72┼0┼",
-            "PrefabID": "f2441585d37f1914395df59a57c5e925",
-            "Name": "Shutters (1)",
-            "LocalPRS": "-53┼-72┼0┼",
-            "SortPath": "MapObjects/Shutters&BlastDoors",
-            "Object": {
-              "ClassDatas": [
-                {
-                  "ClassID": "APCPoweredDevice@0",
-                  "Data": [
-                    {
-                      "Name": "isSelfPowered",
-                      "Data": "True"
                     }
                   ]
                 }
@@ -725506,13 +725565,6 @@
             }
           },
           {
-            "GitID": "d0db8fde5778a8cf4ad3c8622d09c98f_-52┼-82┼0┼",
-            "PrefabID": "d0db8fde5778a8cf4ad3c8622d09c98f",
-            "Name": "ValleyClueBook (1)",
-            "LocalPRS": "-52┼-82┼0┼",
-            "SortPath": "TESTING TEMP DELETE"
-          },
-          {
             "GitID": "9fb2fbfd8a7e36f4c8cc32c927713ab0_-52┼-80┼0┼",
             "PrefabID": "9fb2fbfd8a7e36f4c8cc32c927713ab0",
             "Name": "AirlockVault (2)",
@@ -725583,13 +725635,6 @@
                 }
               ]
             }
-          },
-          {
-            "GitID": "d5e025aa25145c744ae2e3883cd7dd39_-52┼-76.25┼0┼",
-            "PrefabID": "d5e025aa25145c744ae2e3883cd7dd39",
-            "Name": "CannabisLeaf (1)",
-            "LocalPRS": "-52┼-76.25┼0┼",
-            "SortPath": "MapObjects/Other"
           },
           {
             "GitID": "c937e0abe85aca9499d09951de736ec6_-52┼-75┼0┼",
@@ -733857,6 +733902,11 @@
                       "Data": "15"
                     },
                     {
+                      "Name": "defaultProjectile",
+                      "Data": "{\"ForeverId\":\"006675ded4cd7674c8a77c3251b6d306\",\"ComponentName\":\"Bullet\"}",
+                      "IsPrefabID": true
+                    },
+                    {
                       "Name": "gunLossChance",
                       "Data": "100"
                     },
@@ -734340,8 +734390,17 @@
                       "Data": "16"
                     },
                     {
+                      "Name": "defaultProjectile",
+                      "Data": "{\"ForeverId\":\"006675ded4cd7674c8a77c3251b6d306\",\"ComponentName\":\"Bullet\"}",
+                      "IsPrefabID": true
+                    },
+                    {
                       "Name": "gunLossChance",
                       "Data": "100"
+                    },
+                    {
+                      "Name": "defaultFireDelay",
+                      "Data": "2"
                     },
                     {
                       "Name": "turretType",
@@ -743183,10 +743242,10 @@
             }
           },
           {
-            "GitID": "1gVVwsp$tC6EF8VO_69n_-34.9971┼-86┼0┼",
+            "GitID": "1gVVwsp$tC6EF8VO_69n_-34.997┼-86┼0┼",
             "PrefabID": "1gVVwsp$tC6EF8VO_69n",
             "Name": "MobSpawner clown (16)c",
-            "LocalPRS": "-34.9971┼-86┼0┼",
+            "LocalPRS": "-34.997┼-86┼0┼",
             "SortPath": "MapObjects/MobSpawners/notele",
             "Object": {
               "ClassDatas": [
@@ -743204,10 +743263,10 @@
             }
           },
           {
-            "GitID": "1gVVwsp$tC6EF8VO_69n_-34.9961┼-86┼0┼",
+            "GitID": "1gVVwsp$tC6EF8VO_69n_-34.996┼-86┼0┼",
             "PrefabID": "1gVVwsp$tC6EF8VO_69n",
             "Name": "MobSpawner naked clown (16)",
-            "LocalPRS": "-34.9961┼-86┼0┼",
+            "LocalPRS": "-34.996┼-86┼0┼",
             "SortPath": "MapObjects/MobSpawners/notele",
             "Object": {
               "ClassDatas": [
@@ -752460,10 +752519,10 @@
             }
           },
           {
-            "GitID": "1gVVwsp$tC6EF8VO_69n_-26.9971┼-86┼0┼",
+            "GitID": "1gVVwsp$tC6EF8VO_69n_-26.997┼-86┼0┼",
             "PrefabID": "1gVVwsp$tC6EF8VO_69n",
             "Name": "MobSpawner clown (6)",
-            "LocalPRS": "-26.9971┼-86┼0┼",
+            "LocalPRS": "-26.997┼-86┼0┼",
             "SortPath": "MapObjects/MobSpawners/notele",
             "Object": {
               "ClassDatas": [
@@ -752889,46 +752948,6 @@
             "Name": "Bones (1)",
             "LocalPRS": "-26.95┼-82.05┼0┼",
             "SortPath": "MapObjects/Other"
-          },
-          {
-            "GitID": "2304f6197e788654ebfe0cf0947a8b1a_-26.5┼-143.5┼0┼",
-            "PrefabID": "2304f6197e788654ebfe0cf0947a8b1a",
-            "Name": "SW_SolarHighlight TEMP DELET",
-            "LocalPRS": "-26.5┼-143.5┼0┼1↔1↔2.68↔",
-            "SortPath": "Lighting/misc",
-            "Object": {
-              "ClassDatas": [],
-              "Children": [
-                {
-                  "LocalPRS": "0┼0┼0┼10.74↔10.74↔2.68↔",
-                  "ID": "0,2",
-                  "ClassDatas": [
-                    {
-                      "ClassID": "LightSprite@0",
-                      "Data": [
-                        {
-                          "Name": "InitialColour",
-                          "Data": "ÿÿÿ"
-                        }
-                      ]
-                    },
-                    {
-                      "ClassID": "LightSpriteHandler@0",
-                      "Data": [
-                        {
-                          "Name": "InitialPresentSpriteSet",
-                          "Data": "5bdbe339de217f646897cd4330d637b6"
-                        },
-                        {
-                          "Name": "InitialColour",
-                          "Data": "ÿÿÿ"
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
           },
           {
             "GitID": "2304f6197e788654ebfe0cf0947a8b1a_-26┼46┼0┼",
@@ -757298,8 +757317,17 @@
                       "Data": "15"
                     },
                     {
+                      "Name": "defaultProjectile",
+                      "Data": "{\"ForeverId\":\"006675ded4cd7674c8a77c3251b6d306\",\"ComponentName\":\"Bullet\"}",
+                      "IsPrefabID": true
+                    },
+                    {
                       "Name": "gunLossChance",
                       "Data": "100"
+                    },
+                    {
+                      "Name": "defaultFireDelay",
+                      "Data": "1.4"
                     },
                     {
                       "Name": "turretType",
@@ -760076,8 +760104,17 @@
                       "Data": "19"
                     },
                     {
+                      "Name": "defaultProjectile",
+                      "Data": "{\"ForeverId\":\"006675ded4cd7674c8a77c3251b6d306\",\"ComponentName\":\"Bullet\"}",
+                      "IsPrefabID": true
+                    },
+                    {
                       "Name": "gunLossChance",
                       "Data": "100"
+                    },
+                    {
+                      "Name": "defaultFireDelay",
+                      "Data": "1.7"
                     },
                     {
                       "Name": "turretType",
@@ -766438,6 +766475,10 @@
                         {
                           "Name": "randomInitialSprite",
                           "Data": "False"
+                        },
+                        {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
                         },
                         {
                           "Name": "doReverseAnimation",
@@ -780326,6 +780367,10 @@
                           "Data": "False"
                         },
                         {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
+                        },
+                        {
                           "Name": "doReverseAnimation",
                           "Data": "False"
                         },
@@ -782228,6 +782273,10 @@
                         {
                           "Name": "randomInitialSprite",
                           "Data": "False"
+                        },
+                        {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
                         },
                         {
                           "Name": "doReverseAnimation",
@@ -795576,6 +795625,10 @@
                           "Data": "False"
                         },
                         {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
+                        },
+                        {
                           "Name": "doReverseAnimation",
                           "Data": "False"
                         },
@@ -796127,6 +796180,10 @@
                         {
                           "Name": "randomInitialSprite",
                           "Data": "False"
+                        },
+                        {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
                         },
                         {
                           "Name": "doReverseAnimation",
@@ -801354,6 +801411,10 @@
                         {
                           "Name": "randomInitialSprite",
                           "Data": "False"
+                        },
+                        {
+                          "Name": "spriteRenderer",
+                          "Data": "NULL"
                         },
                         {
                           "Name": "doReverseAnimation",
@@ -836496,51 +836557,51 @@
                     },
                     {
                       "Name": "armoredBodyParts#1@armor@Melee",
-                      "Data": "0"
+                      "Data": "100"
                     },
                     {
                       "Name": "armoredBodyParts#1@armor@Bullet",
-                      "Data": "0"
+                      "Data": "100"
                     },
                     {
                       "Name": "armoredBodyParts#1@armor@Laser",
-                      "Data": "0"
+                      "Data": "100"
                     },
                     {
                       "Name": "armoredBodyParts#1@armor@Energy",
-                      "Data": "0"
+                      "Data": "100"
                     },
                     {
                       "Name": "armoredBodyParts#1@armor@Bomb",
-                      "Data": "0"
+                      "Data": "100"
                     },
                     {
                       "Name": "armoredBodyParts#1@armor@Rad",
-                      "Data": "0"
+                      "Data": "100"
                     },
                     {
                       "Name": "armoredBodyParts#1@armor@Fire",
-                      "Data": "0"
+                      "Data": "100"
                     },
                     {
                       "Name": "armoredBodyParts#1@armor@Acid",
-                      "Data": "0"
+                      "Data": "100"
                     },
                     {
                       "Name": "armoredBodyParts#1@armor@Magic",
-                      "Data": "0"
+                      "Data": "100"
                     },
                     {
                       "Name": "armoredBodyParts#1@armor@Bio",
-                      "Data": "0"
+                      "Data": "100"
                     },
                     {
                       "Name": "armoredBodyParts#1@armor@Anomaly",
-                      "Data": "0"
+                      "Data": "100"
                     },
                     {
                       "Name": "armoredBodyParts#1@armor@DismembermentProtectionChance",
-                      "Data": "0"
+                      "Data": "100"
                     },
                     {
                       "Name": "armoredBodyParts#1@armor@StunImmunity",
@@ -836548,11 +836609,11 @@
                     },
                     {
                       "Name": "armoredBodyParts#1@armor@TemperatureProtectionInK",
-                      "Data": "268.15,313.15"
+                      "Data": "0,20000"
                     },
                     {
                       "Name": "armoredBodyParts#1@armor@PressureProtectionInKpa",
-                      "Data": "30,300"
+                      "Data": "0,20000"
                     },
                     {
                       "Name": "armoredBodyParts#0@armoringBodyPartType",
@@ -836560,51 +836621,51 @@
                     },
                     {
                       "Name": "armoredBodyParts#0@armor@Melee",
-                      "Data": "0"
+                      "Data": "100"
                     },
                     {
                       "Name": "armoredBodyParts#0@armor@Bullet",
-                      "Data": "0"
+                      "Data": "100"
                     },
                     {
                       "Name": "armoredBodyParts#0@armor@Laser",
-                      "Data": "0"
+                      "Data": "100"
                     },
                     {
                       "Name": "armoredBodyParts#0@armor@Energy",
-                      "Data": "0"
+                      "Data": "100"
                     },
                     {
                       "Name": "armoredBodyParts#0@armor@Bomb",
-                      "Data": "0"
+                      "Data": "100"
                     },
                     {
                       "Name": "armoredBodyParts#0@armor@Rad",
-                      "Data": "0"
+                      "Data": "100"
                     },
                     {
                       "Name": "armoredBodyParts#0@armor@Fire",
-                      "Data": "0"
+                      "Data": "100"
                     },
                     {
                       "Name": "armoredBodyParts#0@armor@Acid",
-                      "Data": "0"
+                      "Data": "100"
                     },
                     {
                       "Name": "armoredBodyParts#0@armor@Magic",
-                      "Data": "0"
+                      "Data": "100"
                     },
                     {
                       "Name": "armoredBodyParts#0@armor@Bio",
-                      "Data": "0"
+                      "Data": "100"
                     },
                     {
                       "Name": "armoredBodyParts#0@armor@Anomaly",
-                      "Data": "0"
+                      "Data": "100"
                     },
                     {
                       "Name": "armoredBodyParts#0@armor@DismembermentProtectionChance",
-                      "Data": "0"
+                      "Data": "100"
                     },
                     {
                       "Name": "armoredBodyParts#0@armor@StunImmunity",
@@ -836612,11 +836673,11 @@
                     },
                     {
                       "Name": "armoredBodyParts#0@armor@TemperatureProtectionInK",
-                      "Data": "268.15,313.15"
+                      "Data": "0,20000"
                     },
                     {
                       "Name": "armoredBodyParts#0@armor@PressureProtectionInKpa",
-                      "Data": "30,300"
+                      "Data": "0,20000"
                     }
                   ]
                 }
@@ -843688,63 +843749,6 @@
                         {
                           "Name": "InitialColour",
                           "Data": "«Òÿ\u0014"
-                        },
-                        {
-                          "Name": "initialSortingOrder",
-                          "Data": "-1"
-                        },
-                        {
-                          "Name": "initialSortingLayerName",
-                          "Data": ""
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "Name": "helper",
-                  "LocalPRS": "0┼0┼0┼17.9↔22.8↔1↔",
-                  "ObjectLayer": 28,
-                  "ID": "0,4",
-                  "ClassDatas": [
-                    {
-                      "ClassID": "Transform@0",
-                      "Data": []
-                    },
-                    {
-                      "ClassID": "SpriteRenderer@0",
-                      "Data": []
-                    },
-                    {
-                      "ClassID": "SpriteHandler@0",
-                      "Data": [
-                        {
-                          "Name": "NetworkThis",
-                          "Data": "True"
-                        },
-                        {
-                          "Name": "InitialPresentSpriteSet",
-                          "Data": "5bdbe339de217f646897cd4330d637b6"
-                        },
-                        {
-                          "Name": "randomInitialSprite",
-                          "Data": "False"
-                        },
-                        {
-                          "Name": "doReverseAnimation",
-                          "Data": "False"
-                        },
-                        {
-                          "Name": "pushTextureOnStartUp",
-                          "Data": "True"
-                        },
-                        {
-                          "Name": "initialVariantIndex",
-                          "Data": "0"
-                        },
-                        {
-                          "Name": "InitialColour",
-                          "Data": "ÿÿÿÿ"
                         },
                         {
                           "Name": "initialSortingOrder",
@@ -877055,63 +877059,6 @@
                       ]
                     }
                   ]
-                },
-                {
-                  "Name": "helper",
-                  "LocalPRS": "0┼0┼0┼2↔2↔1↔",
-                  "ObjectLayer": 28,
-                  "ID": "0,3",
-                  "ClassDatas": [
-                    {
-                      "ClassID": "Transform@0",
-                      "Data": []
-                    },
-                    {
-                      "ClassID": "SpriteRenderer@0",
-                      "Data": []
-                    },
-                    {
-                      "ClassID": "SpriteHandler@0",
-                      "Data": [
-                        {
-                          "Name": "NetworkThis",
-                          "Data": "True"
-                        },
-                        {
-                          "Name": "InitialPresentSpriteSet",
-                          "Data": "bd732cd97d648554899e495c442e82b3"
-                        },
-                        {
-                          "Name": "randomInitialSprite",
-                          "Data": "False"
-                        },
-                        {
-                          "Name": "doReverseAnimation",
-                          "Data": "False"
-                        },
-                        {
-                          "Name": "pushTextureOnStartUp",
-                          "Data": "True"
-                        },
-                        {
-                          "Name": "initialVariantIndex",
-                          "Data": "0"
-                        },
-                        {
-                          "Name": "InitialColour",
-                          "Data": "ÿÿÿÿ"
-                        },
-                        {
-                          "Name": "initialSortingOrder",
-                          "Data": "-1"
-                        },
-                        {
-                          "Name": "initialSortingLayerName",
-                          "Data": ""
-                        }
-                      ]
-                    }
-                  ]
                 }
               ]
             }
@@ -877709,63 +877656,6 @@
                       ]
                     }
                   ]
-                },
-                {
-                  "Name": "helper",
-                  "LocalPRS": "0┼0┼0┼2↔2↔1↔",
-                  "ObjectLayer": 28,
-                  "ID": "0,3",
-                  "ClassDatas": [
-                    {
-                      "ClassID": "Transform@0",
-                      "Data": []
-                    },
-                    {
-                      "ClassID": "SpriteRenderer@0",
-                      "Data": []
-                    },
-                    {
-                      "ClassID": "SpriteHandler@0",
-                      "Data": [
-                        {
-                          "Name": "NetworkThis",
-                          "Data": "True"
-                        },
-                        {
-                          "Name": "InitialPresentSpriteSet",
-                          "Data": "bd732cd97d648554899e495c442e82b3"
-                        },
-                        {
-                          "Name": "randomInitialSprite",
-                          "Data": "False"
-                        },
-                        {
-                          "Name": "doReverseAnimation",
-                          "Data": "False"
-                        },
-                        {
-                          "Name": "pushTextureOnStartUp",
-                          "Data": "True"
-                        },
-                        {
-                          "Name": "initialVariantIndex",
-                          "Data": "0"
-                        },
-                        {
-                          "Name": "InitialColour",
-                          "Data": "ÿÿÿÿ"
-                        },
-                        {
-                          "Name": "initialSortingOrder",
-                          "Data": "-1"
-                        },
-                        {
-                          "Name": "initialSortingLayerName",
-                          "Data": ""
-                        }
-                      ]
-                    }
-                  ]
                 }
               ]
             }
@@ -877806,63 +877696,6 @@
                       ]
                     }
                   ]
-                },
-                {
-                  "Name": "helper",
-                  "LocalPRS": "0┼0┼0┼2↔2↔1↔",
-                  "ObjectLayer": 28,
-                  "ID": "0,3",
-                  "ClassDatas": [
-                    {
-                      "ClassID": "Transform@0",
-                      "Data": []
-                    },
-                    {
-                      "ClassID": "SpriteRenderer@0",
-                      "Data": []
-                    },
-                    {
-                      "ClassID": "SpriteHandler@0",
-                      "Data": [
-                        {
-                          "Name": "NetworkThis",
-                          "Data": "True"
-                        },
-                        {
-                          "Name": "InitialPresentSpriteSet",
-                          "Data": "bd732cd97d648554899e495c442e82b3"
-                        },
-                        {
-                          "Name": "randomInitialSprite",
-                          "Data": "False"
-                        },
-                        {
-                          "Name": "doReverseAnimation",
-                          "Data": "False"
-                        },
-                        {
-                          "Name": "pushTextureOnStartUp",
-                          "Data": "True"
-                        },
-                        {
-                          "Name": "initialVariantIndex",
-                          "Data": "0"
-                        },
-                        {
-                          "Name": "InitialColour",
-                          "Data": "ÿÿÿÿ"
-                        },
-                        {
-                          "Name": "initialSortingOrder",
-                          "Data": "-1"
-                        },
-                        {
-                          "Name": "initialSortingLayerName",
-                          "Data": ""
-                        }
-                      ]
-                    }
-                  ]
                 }
               ]
             }
@@ -877899,63 +877732,6 @@
                         {
                           "Name": "InitialColour",
                           "Data": "ÿÿÿÒ"
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "Name": "helper",
-                  "LocalPRS": "0┼0┼0┼2↔2↔1↔",
-                  "ObjectLayer": 28,
-                  "ID": "0,3",
-                  "ClassDatas": [
-                    {
-                      "ClassID": "Transform@0",
-                      "Data": []
-                    },
-                    {
-                      "ClassID": "SpriteRenderer@0",
-                      "Data": []
-                    },
-                    {
-                      "ClassID": "SpriteHandler@0",
-                      "Data": [
-                        {
-                          "Name": "NetworkThis",
-                          "Data": "True"
-                        },
-                        {
-                          "Name": "InitialPresentSpriteSet",
-                          "Data": "bd732cd97d648554899e495c442e82b3"
-                        },
-                        {
-                          "Name": "randomInitialSprite",
-                          "Data": "False"
-                        },
-                        {
-                          "Name": "doReverseAnimation",
-                          "Data": "False"
-                        },
-                        {
-                          "Name": "pushTextureOnStartUp",
-                          "Data": "True"
-                        },
-                        {
-                          "Name": "initialVariantIndex",
-                          "Data": "0"
-                        },
-                        {
-                          "Name": "InitialColour",
-                          "Data": "ÿÿÿÿ"
-                        },
-                        {
-                          "Name": "initialSortingOrder",
-                          "Data": "-1"
-                        },
-                        {
-                          "Name": "initialSortingLayerName",
-                          "Data": ""
                         }
                       ]
                     }
@@ -878120,63 +877896,6 @@
                       ]
                     }
                   ]
-                },
-                {
-                  "Name": "helper",
-                  "LocalPRS": "0┼0┼0┼2↔2↔1↔",
-                  "ObjectLayer": 28,
-                  "ID": "0,3",
-                  "ClassDatas": [
-                    {
-                      "ClassID": "Transform@0",
-                      "Data": []
-                    },
-                    {
-                      "ClassID": "SpriteRenderer@0",
-                      "Data": []
-                    },
-                    {
-                      "ClassID": "SpriteHandler@0",
-                      "Data": [
-                        {
-                          "Name": "NetworkThis",
-                          "Data": "True"
-                        },
-                        {
-                          "Name": "InitialPresentSpriteSet",
-                          "Data": "bd732cd97d648554899e495c442e82b3"
-                        },
-                        {
-                          "Name": "randomInitialSprite",
-                          "Data": "False"
-                        },
-                        {
-                          "Name": "doReverseAnimation",
-                          "Data": "False"
-                        },
-                        {
-                          "Name": "pushTextureOnStartUp",
-                          "Data": "True"
-                        },
-                        {
-                          "Name": "initialVariantIndex",
-                          "Data": "0"
-                        },
-                        {
-                          "Name": "InitialColour",
-                          "Data": "ÿÿÿÿ"
-                        },
-                        {
-                          "Name": "initialSortingOrder",
-                          "Data": "-1"
-                        },
-                        {
-                          "Name": "initialSortingLayerName",
-                          "Data": ""
-                        }
-                      ]
-                    }
-                  ]
                 }
               ]
             }
@@ -878213,63 +877932,6 @@
                         {
                           "Name": "InitialColour",
                           "Data": "ÿÿÿÒ"
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "Name": "helper",
-                  "LocalPRS": "0┼0┼0┼2↔2↔1↔",
-                  "ObjectLayer": 28,
-                  "ID": "0,3",
-                  "ClassDatas": [
-                    {
-                      "ClassID": "Transform@0",
-                      "Data": []
-                    },
-                    {
-                      "ClassID": "SpriteRenderer@0",
-                      "Data": []
-                    },
-                    {
-                      "ClassID": "SpriteHandler@0",
-                      "Data": [
-                        {
-                          "Name": "NetworkThis",
-                          "Data": "True"
-                        },
-                        {
-                          "Name": "InitialPresentSpriteSet",
-                          "Data": "bd732cd97d648554899e495c442e82b3"
-                        },
-                        {
-                          "Name": "randomInitialSprite",
-                          "Data": "False"
-                        },
-                        {
-                          "Name": "doReverseAnimation",
-                          "Data": "False"
-                        },
-                        {
-                          "Name": "pushTextureOnStartUp",
-                          "Data": "True"
-                        },
-                        {
-                          "Name": "initialVariantIndex",
-                          "Data": "0"
-                        },
-                        {
-                          "Name": "InitialColour",
-                          "Data": "ÿÿÿÿ"
-                        },
-                        {
-                          "Name": "initialSortingOrder",
-                          "Data": "-1"
-                        },
-                        {
-                          "Name": "initialSortingLayerName",
-                          "Data": ""
                         }
                       ]
                     }
@@ -878354,63 +878016,6 @@
                       ]
                     }
                   ]
-                },
-                {
-                  "Name": "helper",
-                  "LocalPRS": "0┼0┼0┼2↔2↔1↔",
-                  "ObjectLayer": 28,
-                  "ID": "0,3",
-                  "ClassDatas": [
-                    {
-                      "ClassID": "Transform@0",
-                      "Data": []
-                    },
-                    {
-                      "ClassID": "SpriteRenderer@0",
-                      "Data": []
-                    },
-                    {
-                      "ClassID": "SpriteHandler@0",
-                      "Data": [
-                        {
-                          "Name": "NetworkThis",
-                          "Data": "True"
-                        },
-                        {
-                          "Name": "InitialPresentSpriteSet",
-                          "Data": "bd732cd97d648554899e495c442e82b3"
-                        },
-                        {
-                          "Name": "randomInitialSprite",
-                          "Data": "False"
-                        },
-                        {
-                          "Name": "doReverseAnimation",
-                          "Data": "False"
-                        },
-                        {
-                          "Name": "pushTextureOnStartUp",
-                          "Data": "True"
-                        },
-                        {
-                          "Name": "initialVariantIndex",
-                          "Data": "0"
-                        },
-                        {
-                          "Name": "InitialColour",
-                          "Data": "ÿÿÿÿ"
-                        },
-                        {
-                          "Name": "initialSortingOrder",
-                          "Data": "-1"
-                        },
-                        {
-                          "Name": "initialSortingLayerName",
-                          "Data": ""
-                        }
-                      ]
-                    }
-                  ]
                 }
               ]
             }
@@ -878482,63 +878087,6 @@
                         {
                           "Name": "InitialColour",
                           "Data": "ÿÿÿÒ"
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "Name": "helper",
-                  "LocalPRS": "0┼0┼0┼2↔2↔1↔",
-                  "ObjectLayer": 28,
-                  "ID": "0,3",
-                  "ClassDatas": [
-                    {
-                      "ClassID": "Transform@0",
-                      "Data": []
-                    },
-                    {
-                      "ClassID": "SpriteRenderer@0",
-                      "Data": []
-                    },
-                    {
-                      "ClassID": "SpriteHandler@0",
-                      "Data": [
-                        {
-                          "Name": "NetworkThis",
-                          "Data": "True"
-                        },
-                        {
-                          "Name": "InitialPresentSpriteSet",
-                          "Data": "bd732cd97d648554899e495c442e82b3"
-                        },
-                        {
-                          "Name": "randomInitialSprite",
-                          "Data": "False"
-                        },
-                        {
-                          "Name": "doReverseAnimation",
-                          "Data": "False"
-                        },
-                        {
-                          "Name": "pushTextureOnStartUp",
-                          "Data": "True"
-                        },
-                        {
-                          "Name": "initialVariantIndex",
-                          "Data": "0"
-                        },
-                        {
-                          "Name": "InitialColour",
-                          "Data": "ÿÿÿÿ"
-                        },
-                        {
-                          "Name": "initialSortingOrder",
-                          "Data": "-1"
-                        },
-                        {
-                          "Name": "initialSortingLayerName",
-                          "Data": ""
                         }
                       ]
                     }
@@ -878621,63 +878169,6 @@
                         {
                           "Name": "InitialColour",
                           "Data": "ÿÿÿÒ"
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "Name": "helper",
-                  "LocalPRS": "0┼0┼0┼2↔2↔1↔",
-                  "ObjectLayer": 28,
-                  "ID": "0,3",
-                  "ClassDatas": [
-                    {
-                      "ClassID": "Transform@0",
-                      "Data": []
-                    },
-                    {
-                      "ClassID": "SpriteRenderer@0",
-                      "Data": []
-                    },
-                    {
-                      "ClassID": "SpriteHandler@0",
-                      "Data": [
-                        {
-                          "Name": "NetworkThis",
-                          "Data": "True"
-                        },
-                        {
-                          "Name": "InitialPresentSpriteSet",
-                          "Data": "bd732cd97d648554899e495c442e82b3"
-                        },
-                        {
-                          "Name": "randomInitialSprite",
-                          "Data": "False"
-                        },
-                        {
-                          "Name": "doReverseAnimation",
-                          "Data": "False"
-                        },
-                        {
-                          "Name": "pushTextureOnStartUp",
-                          "Data": "True"
-                        },
-                        {
-                          "Name": "initialVariantIndex",
-                          "Data": "0"
-                        },
-                        {
-                          "Name": "InitialColour",
-                          "Data": "ÿÿÿÿ"
-                        },
-                        {
-                          "Name": "initialSortingOrder",
-                          "Data": "-1"
-                        },
-                        {
-                          "Name": "initialSortingLayerName",
-                          "Data": ""
                         }
                       ]
                     }
@@ -878779,63 +878270,6 @@
                         {
                           "Name": "InitialColour",
                           "Data": "ÿÿÿÒ"
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "Name": "helper",
-                  "LocalPRS": "0┼0┼0┼2↔2↔1↔",
-                  "ObjectLayer": 28,
-                  "ID": "0,3",
-                  "ClassDatas": [
-                    {
-                      "ClassID": "Transform@0",
-                      "Data": []
-                    },
-                    {
-                      "ClassID": "SpriteRenderer@0",
-                      "Data": []
-                    },
-                    {
-                      "ClassID": "SpriteHandler@0",
-                      "Data": [
-                        {
-                          "Name": "NetworkThis",
-                          "Data": "True"
-                        },
-                        {
-                          "Name": "InitialPresentSpriteSet",
-                          "Data": "bd732cd97d648554899e495c442e82b3"
-                        },
-                        {
-                          "Name": "randomInitialSprite",
-                          "Data": "False"
-                        },
-                        {
-                          "Name": "doReverseAnimation",
-                          "Data": "False"
-                        },
-                        {
-                          "Name": "pushTextureOnStartUp",
-                          "Data": "True"
-                        },
-                        {
-                          "Name": "initialVariantIndex",
-                          "Data": "0"
-                        },
-                        {
-                          "Name": "InitialColour",
-                          "Data": "ÿÿÿÿ"
-                        },
-                        {
-                          "Name": "initialSortingOrder",
-                          "Data": "-1"
-                        },
-                        {
-                          "Name": "initialSortingLayerName",
-                          "Data": ""
                         }
                       ]
                     }
@@ -878948,63 +878382,6 @@
                       ]
                     }
                   ]
-                },
-                {
-                  "Name": "helper",
-                  "LocalPRS": "0┼0┼0┼2↔2↔1↔",
-                  "ObjectLayer": 28,
-                  "ID": "0,3",
-                  "ClassDatas": [
-                    {
-                      "ClassID": "Transform@0",
-                      "Data": []
-                    },
-                    {
-                      "ClassID": "SpriteRenderer@0",
-                      "Data": []
-                    },
-                    {
-                      "ClassID": "SpriteHandler@0",
-                      "Data": [
-                        {
-                          "Name": "NetworkThis",
-                          "Data": "True"
-                        },
-                        {
-                          "Name": "InitialPresentSpriteSet",
-                          "Data": "bd732cd97d648554899e495c442e82b3"
-                        },
-                        {
-                          "Name": "randomInitialSprite",
-                          "Data": "False"
-                        },
-                        {
-                          "Name": "doReverseAnimation",
-                          "Data": "False"
-                        },
-                        {
-                          "Name": "pushTextureOnStartUp",
-                          "Data": "True"
-                        },
-                        {
-                          "Name": "initialVariantIndex",
-                          "Data": "0"
-                        },
-                        {
-                          "Name": "InitialColour",
-                          "Data": "ÿÿÿÿ"
-                        },
-                        {
-                          "Name": "initialSortingOrder",
-                          "Data": "-1"
-                        },
-                        {
-                          "Name": "initialSortingLayerName",
-                          "Data": ""
-                        }
-                      ]
-                    }
-                  ]
                 }
               ]
             }
@@ -879052,63 +878429,6 @@
                       ]
                     }
                   ]
-                },
-                {
-                  "Name": "helper",
-                  "LocalPRS": "0┼0┼0┼2↔2↔1↔",
-                  "ObjectLayer": 28,
-                  "ID": "0,3",
-                  "ClassDatas": [
-                    {
-                      "ClassID": "Transform@0",
-                      "Data": []
-                    },
-                    {
-                      "ClassID": "SpriteRenderer@0",
-                      "Data": []
-                    },
-                    {
-                      "ClassID": "SpriteHandler@0",
-                      "Data": [
-                        {
-                          "Name": "NetworkThis",
-                          "Data": "True"
-                        },
-                        {
-                          "Name": "InitialPresentSpriteSet",
-                          "Data": "bd732cd97d648554899e495c442e82b3"
-                        },
-                        {
-                          "Name": "randomInitialSprite",
-                          "Data": "False"
-                        },
-                        {
-                          "Name": "doReverseAnimation",
-                          "Data": "False"
-                        },
-                        {
-                          "Name": "pushTextureOnStartUp",
-                          "Data": "True"
-                        },
-                        {
-                          "Name": "initialVariantIndex",
-                          "Data": "0"
-                        },
-                        {
-                          "Name": "InitialColour",
-                          "Data": "ÿÿÿÿ"
-                        },
-                        {
-                          "Name": "initialSortingOrder",
-                          "Data": "-1"
-                        },
-                        {
-                          "Name": "initialSortingLayerName",
-                          "Data": ""
-                        }
-                      ]
-                    }
-                  ]
                 }
               ]
             }
@@ -879152,63 +878472,6 @@
                         {
                           "Name": "InitialColour",
                           "Data": "ÿÿÿÒ"
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "Name": "helper",
-                  "LocalPRS": "0┼0┼0┼2↔2↔1↔",
-                  "ObjectLayer": 28,
-                  "ID": "0,3",
-                  "ClassDatas": [
-                    {
-                      "ClassID": "Transform@0",
-                      "Data": []
-                    },
-                    {
-                      "ClassID": "SpriteRenderer@0",
-                      "Data": []
-                    },
-                    {
-                      "ClassID": "SpriteHandler@0",
-                      "Data": [
-                        {
-                          "Name": "NetworkThis",
-                          "Data": "True"
-                        },
-                        {
-                          "Name": "InitialPresentSpriteSet",
-                          "Data": "bd732cd97d648554899e495c442e82b3"
-                        },
-                        {
-                          "Name": "randomInitialSprite",
-                          "Data": "False"
-                        },
-                        {
-                          "Name": "doReverseAnimation",
-                          "Data": "False"
-                        },
-                        {
-                          "Name": "pushTextureOnStartUp",
-                          "Data": "True"
-                        },
-                        {
-                          "Name": "initialVariantIndex",
-                          "Data": "0"
-                        },
-                        {
-                          "Name": "InitialColour",
-                          "Data": "ÿÿÿÿ"
-                        },
-                        {
-                          "Name": "initialSortingOrder",
-                          "Data": "-1"
-                        },
-                        {
-                          "Name": "initialSortingLayerName",
-                          "Data": ""
                         }
                       ]
                     }
@@ -879286,63 +878549,6 @@
                       ]
                     }
                   ]
-                },
-                {
-                  "Name": "helper",
-                  "LocalPRS": "0┼0┼0┼2↔2↔1↔",
-                  "ObjectLayer": 28,
-                  "ID": "0,3",
-                  "ClassDatas": [
-                    {
-                      "ClassID": "Transform@0",
-                      "Data": []
-                    },
-                    {
-                      "ClassID": "SpriteRenderer@0",
-                      "Data": []
-                    },
-                    {
-                      "ClassID": "SpriteHandler@0",
-                      "Data": [
-                        {
-                          "Name": "NetworkThis",
-                          "Data": "True"
-                        },
-                        {
-                          "Name": "InitialPresentSpriteSet",
-                          "Data": "bd732cd97d648554899e495c442e82b3"
-                        },
-                        {
-                          "Name": "randomInitialSprite",
-                          "Data": "False"
-                        },
-                        {
-                          "Name": "doReverseAnimation",
-                          "Data": "False"
-                        },
-                        {
-                          "Name": "pushTextureOnStartUp",
-                          "Data": "True"
-                        },
-                        {
-                          "Name": "initialVariantIndex",
-                          "Data": "0"
-                        },
-                        {
-                          "Name": "InitialColour",
-                          "Data": "ÿÿÿÿ"
-                        },
-                        {
-                          "Name": "initialSortingOrder",
-                          "Data": "-1"
-                        },
-                        {
-                          "Name": "initialSortingLayerName",
-                          "Data": ""
-                        }
-                      ]
-                    }
-                  ]
                 }
               ]
             }
@@ -879383,63 +878589,6 @@
                       ]
                     }
                   ]
-                },
-                {
-                  "Name": "helper",
-                  "LocalPRS": "0┼0┼0┼2↔2↔1↔",
-                  "ObjectLayer": 28,
-                  "ID": "0,3",
-                  "ClassDatas": [
-                    {
-                      "ClassID": "Transform@0",
-                      "Data": []
-                    },
-                    {
-                      "ClassID": "SpriteRenderer@0",
-                      "Data": []
-                    },
-                    {
-                      "ClassID": "SpriteHandler@0",
-                      "Data": [
-                        {
-                          "Name": "NetworkThis",
-                          "Data": "True"
-                        },
-                        {
-                          "Name": "InitialPresentSpriteSet",
-                          "Data": "bd732cd97d648554899e495c442e82b3"
-                        },
-                        {
-                          "Name": "randomInitialSprite",
-                          "Data": "False"
-                        },
-                        {
-                          "Name": "doReverseAnimation",
-                          "Data": "False"
-                        },
-                        {
-                          "Name": "pushTextureOnStartUp",
-                          "Data": "True"
-                        },
-                        {
-                          "Name": "initialVariantIndex",
-                          "Data": "0"
-                        },
-                        {
-                          "Name": "InitialColour",
-                          "Data": "ÿÿÿÿ"
-                        },
-                        {
-                          "Name": "initialSortingOrder",
-                          "Data": "-1"
-                        },
-                        {
-                          "Name": "initialSortingLayerName",
-                          "Data": ""
-                        }
-                      ]
-                    }
-                  ]
                 }
               ]
             }
@@ -879476,63 +878625,6 @@
                         {
                           "Name": "InitialColour",
                           "Data": "ÿÿÿÒ"
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "Name": "helper",
-                  "LocalPRS": "0┼0┼0┼2↔2↔1↔",
-                  "ObjectLayer": 28,
-                  "ID": "0,3",
-                  "ClassDatas": [
-                    {
-                      "ClassID": "Transform@0",
-                      "Data": []
-                    },
-                    {
-                      "ClassID": "SpriteRenderer@0",
-                      "Data": []
-                    },
-                    {
-                      "ClassID": "SpriteHandler@0",
-                      "Data": [
-                        {
-                          "Name": "NetworkThis",
-                          "Data": "True"
-                        },
-                        {
-                          "Name": "InitialPresentSpriteSet",
-                          "Data": "bd732cd97d648554899e495c442e82b3"
-                        },
-                        {
-                          "Name": "randomInitialSprite",
-                          "Data": "False"
-                        },
-                        {
-                          "Name": "doReverseAnimation",
-                          "Data": "False"
-                        },
-                        {
-                          "Name": "pushTextureOnStartUp",
-                          "Data": "True"
-                        },
-                        {
-                          "Name": "initialVariantIndex",
-                          "Data": "0"
-                        },
-                        {
-                          "Name": "InitialColour",
-                          "Data": "ÿÿÿÿ"
-                        },
-                        {
-                          "Name": "initialSortingOrder",
-                          "Data": "-1"
-                        },
-                        {
-                          "Name": "initialSortingLayerName",
-                          "Data": ""
                         }
                       ]
                     }
@@ -879658,63 +878750,6 @@
                       ]
                     }
                   ]
-                },
-                {
-                  "Name": "helper",
-                  "LocalPRS": "0┼0┼0┼2↔2↔1↔",
-                  "ObjectLayer": 28,
-                  "ID": "0,3",
-                  "ClassDatas": [
-                    {
-                      "ClassID": "Transform@0",
-                      "Data": []
-                    },
-                    {
-                      "ClassID": "SpriteRenderer@0",
-                      "Data": []
-                    },
-                    {
-                      "ClassID": "SpriteHandler@0",
-                      "Data": [
-                        {
-                          "Name": "NetworkThis",
-                          "Data": "True"
-                        },
-                        {
-                          "Name": "InitialPresentSpriteSet",
-                          "Data": "bd732cd97d648554899e495c442e82b3"
-                        },
-                        {
-                          "Name": "randomInitialSprite",
-                          "Data": "False"
-                        },
-                        {
-                          "Name": "doReverseAnimation",
-                          "Data": "False"
-                        },
-                        {
-                          "Name": "pushTextureOnStartUp",
-                          "Data": "True"
-                        },
-                        {
-                          "Name": "initialVariantIndex",
-                          "Data": "0"
-                        },
-                        {
-                          "Name": "InitialColour",
-                          "Data": "ÿÿÿÿ"
-                        },
-                        {
-                          "Name": "initialSortingOrder",
-                          "Data": "-1"
-                        },
-                        {
-                          "Name": "initialSortingLayerName",
-                          "Data": ""
-                        }
-                      ]
-                    }
-                  ]
                 }
               ]
             }
@@ -879751,63 +878786,6 @@
                         {
                           "Name": "InitialColour",
                           "Data": "ÿÿÿÒ"
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "Name": "helper",
-                  "LocalPRS": "0┼0┼0┼2↔2↔1↔",
-                  "ObjectLayer": 28,
-                  "ID": "0,3",
-                  "ClassDatas": [
-                    {
-                      "ClassID": "Transform@0",
-                      "Data": []
-                    },
-                    {
-                      "ClassID": "SpriteRenderer@0",
-                      "Data": []
-                    },
-                    {
-                      "ClassID": "SpriteHandler@0",
-                      "Data": [
-                        {
-                          "Name": "NetworkThis",
-                          "Data": "True"
-                        },
-                        {
-                          "Name": "InitialPresentSpriteSet",
-                          "Data": "bd732cd97d648554899e495c442e82b3"
-                        },
-                        {
-                          "Name": "randomInitialSprite",
-                          "Data": "False"
-                        },
-                        {
-                          "Name": "doReverseAnimation",
-                          "Data": "False"
-                        },
-                        {
-                          "Name": "pushTextureOnStartUp",
-                          "Data": "True"
-                        },
-                        {
-                          "Name": "initialVariantIndex",
-                          "Data": "0"
-                        },
-                        {
-                          "Name": "InitialColour",
-                          "Data": "ÿÿÿÿ"
-                        },
-                        {
-                          "Name": "initialSortingOrder",
-                          "Data": "-1"
-                        },
-                        {
-                          "Name": "initialSortingLayerName",
-                          "Data": ""
                         }
                       ]
                     }
